@@ -1,6 +1,6 @@
 # Computational Creativity
 
-Three generative systems built for the Computational Creativity course at
+Four generative systems built for the Computational Creativity course at
 Leiden (2023–24), rebuilt as working software.
 
 The generators always worked. **The evaluation functions didn't** — and because
@@ -13,6 +13,10 @@ pip install -e .
 python apps/cypher.py --theme war        # co-creative rap, offline
 python apps/poet.py --compare            # the broken scorer vs the fixed one
 ```
+
+The full teardown, with plots, is in
+**[`notebooks/01-scorer-teardown.ipynb`](notebooks/01-scorer-teardown.ipynb)** —
+it renders on GitHub without running anything.
 
 ---
 
@@ -83,7 +87,7 @@ One character: `return -len(included_ingredients)`.
 
 ---
 
-## The three systems
+## The systems
 
 ### 1. `apps/poet.py` — poem generator (Assignment 1)
 
@@ -131,6 +135,35 @@ from cc.recipes.ga import compare
 compare()["fixed"]["count"]     # 24
 compare()["original"]["count"]  # 8
 ```
+
+### 4. `apps/midi.py` — MIDI tokenisation
+
+The original round-trip kept pitch and discarded everything else, giving every
+note a fixed velocity of 64 and a fixed duration of 480 ticks:
+
+| | original file | old round-trip | now |
+|---|---|---|---|
+| duration | 92.2 s | **608.5 s** | 92.2 s |
+| tracks | 4 | 1 | 4 |
+| ticks/beat | 192 | 480 | 192 |
+| velocities | 96, 127 | 64 | 96, 127 |
+| tempo, time signature | present | dropped | preserved |
+
+All 1217 notes now survive identically in pitch, velocity, duration and onset
+spacing. `generate_continuations` — which returned sliding windows of its own
+input, so it could only echo — is replaced by a real Markov chain over
+quantised notes.
+
+```bash
+python apps/midi.py roundtrip data/midi_still_dre.mid
+python apps/midi.py continue  data/midi_still_dre.mid --length 64
+```
+
+It reports its own novelty, and the honest answer is low: the single MIDI file
+here is a looped riff with **4 distinct pitches**, so only three states in the
+whole piece have more than one possible successor. The chain has almost nothing
+to choose between. That is the training data, not the model — and saying so is
+cheaper than a plot that implies otherwise.
 
 ---
 
@@ -195,11 +228,13 @@ continues offline.
 ## Layout
 
 ```
-apps/           poet.py (A1 batch)   cypher.py (A3 interactive)
+apps/           poet.py (A1 batch)   cypher.py (A3 interactive)   midi.py
 src/cc/
   verse/        the shared engine — corpus, markov, syllables, rhyme, theme, score, llm
   recipes/      A2 genetic algorithm
-  grammars/     House of Dust CFGs, sorting hat, MIDI tokenisation
+  music/        MIDI tokenisation and Markov continuation
+  grammars/     House of Dust CFGs, sorting hat
+notebooks/      01-scorer-teardown.ipynb — the evidence, with plots
 data/corpus/    the inspiring set + SOURCES.md
 docs/logbooks/  the three original PDF reports
 reference/      third-party material and our unmodified originals
@@ -228,6 +263,6 @@ the code only.
   interviews. The feature requests those rappers made — flow control, genre
   presets, slang lexicons — map onto `syllables.py`, the scorer weights, and a
   swappable corpus, so they're testable now.
-- Give `midi_tokenize.py` back its duration and velocity. It currently keeps
-  pitch only, so the round-trip flattens every note to a quarter at velocity 64.
+- More MIDI. The continuation model is sound and its training set is one loop;
+  a folder of varied files would give it something to generalise from.
 - Second corpus, public-domain, for side-by-side theme steering.

@@ -16,9 +16,11 @@ dependencies = [
 [project.optional-dependencies]
 # Assignment 2's genetic algorithm.
 recipes = ["geneticalgorithm>=1.0", "matplotlib>=3.5"]
+# MIDI tokenisation and continuation.
+music = ["mido>=1.2"]
 # Optional theme expansion and line polishing. Nothing requires it.
 llm = ["anthropic>=1.0"]
-notebooks = ["jupyter", "matplotlib>=3.5"]
+notebooks = ["jupyter", "nbformat", "matplotlib>=3.5"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

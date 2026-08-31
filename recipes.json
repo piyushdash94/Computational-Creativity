@@ -1,0 +1,86 @@
+{
+  "recipes": [
+    {
+      "name": "beef chilli",
+      "ingredients": [
+        { "amount": "450",  "unit": "g",  "ingredient": "minced beef" },
+        { "amount": "175",  "unit": "g",  "ingredient": "onion" },
+        { "amount": "200",  "unit": "ml", "ingredient": "water" },
+        { "amount": "1000", "unit": "g",  "ingredient": "tomato" },
+        { "amount": "15",   "unit": "g",  "ingredient": "chilli powder" },
+        { "amount": "850",  "unit": "g",  "ingredient": "red kidney beans" }
+      ]
+    },
+    {
+      "name": "cabbage soup",
+      "ingredients": [
+        { "amount": "225",  "unit": "g",  "ingredient": "carrot" },
+        { "amount": "400",  "unit": "g",  "ingredient": "onion" },
+        { "amount": "450",  "unit": "g",  "ingredient": "tomato" },
+        { "amount": "600",  "unit": "g",  "ingredient": "cabbage" },
+        { "amount": "15",   "unit": "g",  "ingredient": "dry onion soup mix" },
+        { "amount": "200",  "unit": "g",  "ingredient": "green bean" },
+        { "amount": "450",  "unit": "ml", "ingredient": "tomato juice" },
+        { "amount": "280",  "unit": "g",  "ingredient": "celery" },
+        { "amount": "200",  "unit": "g",  "ingredient": "beef broth" }
+      ]
+    },
+    {
+      "name": "chicken soup",
+      "ingredients": [
+        { "amount": "15",   "unit": "g",  "ingredient": "butter" },
+        { "amount": "150",  "unit": "g",  "ingredient": "onion" },
+        { "amount": "100",  "unit": "g",  "ingredient": "celery" },
+        { "amount": "1750", "unit": "ml", "ingredient": "chicken broth" },
+        { "amount": "400",  "unit": "ml", "ingredient": "vegetable broth" },
+        { "amount": "250",  "unit": "g",  "ingredient": "chicken breast" },
+        { "amount": "150",  "unit": "g",  "ingredient": "egg noodle" },
+        { "amount": "150",  "unit": "g",  "ingredient": "carrot" },
+        { "amount": "1",    "unit": "g",  "ingredient": "basil" },
+        { "amount": "1",    "unit": "g",  "ingredient": "oregano" }
+      ]
+    },
+    {
+      "name": "chicken tortellini",
+      "ingredients": [
+        { "amount": "450",  "unit": "g",  "ingredient": "chicken breast" },
+        { "amount": "300",  "unit": "g",  "ingredient": "carrot" },
+        { "amount": "200",  "unit": "g",  "ingredient": "celery" },
+        { "amount": "3",    "unit": "g",  "ingredient": "thyme" },
+        { "amount": "1400", "unit": "ml", "ingredient": "chicken broth" },
+        { "amount": "5",    "unit": "g",  "ingredient": "Italian seasoning" },
+        { "amount": "1",    "unit": "g",  "ingredient": "chilli flakes" },
+        { "amount": "500",  "unit": "g",  "ingredient": "cheese tortellini" }
+      ]
+    },
+    {
+      "name": "mulligatawny",
+      "ingredients": [
+        { "amount": "125",  "unit": "g",  "ingredient": "onion" },
+        { "amount": "170",  "unit": "g",  "ingredient": "carrot" },
+        { "amount": "170",  "unit": "g",  "ingredient": "celery" },
+        { "amount": "85",   "unit": "g",  "ingredient": "butter" },
+        { "amount": "15",   "unit": "g",  "ingredient": "flour" },
+        { "amount": "5",    "unit": "g",  "ingredient": "curry powder" },
+        { "amount": "1500", "unit": "ml", "ingredient": "chicken broth" },
+        { "amount": "300",  "unit": "g",  "ingredient": "apple" },
+        { "amount": "50",   "unit": "g",  "ingredient": "rice" },
+        { "amount": "350",  "unit": "g",  "ingredient": "chicken breast" },
+        { "amount": "180",  "unit": "g",  "ingredient": "double cream" }
+      ]
+    },
+    {
+      "name": "salsa verde chicken soup",
+      "ingredients": [
+        { "amount": "450",  "unit": "g",  "ingredient": "chicken breast" },
+        { "amount": "200",  "unit": "g",  "ingredient": "sweetcorn" },
+        { "amount": "850",  "unit": "g",  "ingredient": "white bean" },
+        { "amount": "15",  "unit": "g",  "ingredient": "salsa verde" },
+        { "amount": "10",  "unit": "g",  "ingredient": "coriander" },
+        { "amount": "85",  "unit": "g",  "ingredient": "red onion" },
+        { "amount": "15",  "unit": "g",  "ingredient": "jalapeno" },
+        { "amount": "1200",  "unit": "ml",  "ingredient": "chicken broth" }
+      ]
+    }
+  ]
+}

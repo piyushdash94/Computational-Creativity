@@ -1,0 +1,19 @@
+    style: mumble -- melodic, repetitive, ad-lib heavy, short bars
+    theme words found in corpus: money
+    corpus associates these with it: sleeping, while, loved, mind, fell, woke
+[style: mumble  theme: money  meter: 10 syllables]
+you | Diamonds on the money on my own
+ me | Everybody smiling when the money on my collar and they blinking like a stone
+you | Yeah, yeah, now I know that I love to be alone
+ me | Chains on my mind and it's swirling like a stone
+you | Everybody dancing and the money on it
+ me | Racks on racks on racks on racks and I don't ever wanna quit
+you | Started from the back with the money on it
+ me | Standing on the money in the safe
+
+    learned from 7 choices:
+      theme      0.42 v  #####
+      rhyme      2.23 ^  ###########################
+      meter      0.42 v  #####
+      freshness  0.05 v  #
+    leading preference: rhyme

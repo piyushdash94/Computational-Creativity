@@ -1,0 +1,19 @@
+    style: storytelling -- narrative, past tense, characters and scenes, long bars
+    theme words found in corpus: winter
+    corpus associates these with it: gone, room, chair, holds, passed, away
+[style: storytelling  theme: winter  meter: 10 syllables]
+you | We talked about the winter in the wall
+ me | And old man Douglas passed away the winter in a shoebox in the fall
+you | Made a beat about the winter I was sitting on the mall
+ me | I went back to the picture and he never made a call
+you | First apartment had a letter in the fall
+ me | Keep the paper, keep the photograph Miss Ellis on the mall
+you | We talked about the building won't hold
+ me | My mother's in a car and the way the old cold told
+
+    learned from 7 choices:
+      theme      0.57 v  #######
+      rhyme      1.70 ^  ####################
+      meter      0.99 ^  ############
+      freshness  0.05 v  #
+    leading preference: rhyme

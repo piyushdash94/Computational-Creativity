@@ -101,16 +101,51 @@ python apps/poet.py --compare        # ranks the same poems both ways
 
 ### 2. `apps/cypher.py` — co-creative rap (Assignment 3)
 
-You give a theme and write a bar; it answers with one that rhymes with your
-last word, lands on your syllable count, and sits close to your theme. You pick
-from its suggestions or overrule them.
+You give a theme and write a bar; it offers three that rhyme with your last
+word, land on your syllable count, and sit close to your theme. You pick one or
+overrule it — **and which one you pick changes how it ranks the next bar.**
 
 **Runs fully offline** — no API key, no model download, no network.
 
 ```bash
-python apps/cypher.py --theme war
-python apps/cypher.py --theme sadness --syllables 12 --demo 8   # non-interactive
+python apps/cypher.py --styles                        # list inspiring sets
+python apps/cypher.py --style drill --theme cold
+python apps/cypher.py --style storytelling --syllables 14
 ```
+
+**Four inspiring sets**, discovered from `data/corpus/styles/` — drop a `.txt`
+in and it appears, no code change. The three rap sets are **original writing**
+(published lyrics are copyrighted); they're seeds meant to be expanded, and
+[`styles/README.md`](data/corpus/styles/README.md) explains how. The styles are
+the three the survey covered, and they produce genuinely different vocabulary:
+
+```
+drill         cold   ->  colder, stairwell, flat, jacket, year
+storytelling  mother ->  coins, row, cry, camera, wash
+mumble        money  ->  sleeping, while, loved, mind, fell
+```
+
+**The feedback loop is real.** The report promised an "adaptive feedback
+mechanism [that] helps fine-tune subsequent outputs"; the first version here
+didn't have one — picking a suggestion chose a line and changed nothing else.
+Now each choice is a labelled preference over the scorer's terms, and the
+weights move by a perceptron-style update:
+
+```
+w  <-  w + lr * (chosen_term - mean(rejected_term))
+```
+
+```
+    learned from 6 choices:
+      theme      1.05 ^  #############
+      rhyme      1.35 ^  ################
+      meter      0.42 v  #####
+      freshness  0.40    #####
+    leading preference: rhyme
+```
+
+Ask for `/weights` mid-session to see it. A term that carries no signal — every
+option scoring the same on meter — correctly doesn't move.
 
 ```
 [theme: sadness  meter: 12 syllables]
@@ -197,6 +232,7 @@ of 250 lets them choose.
 | `rhyme.py` | Perfect and slant rhyme from phonemes | Slant rhyme compares the vowel nucleus *and* coda — comparing only the last phoneme rhymed "will" with "illegal". |
 | `theme.py` | Word vectors trained on the corpus | Assignment 1 used `en_core_web_sm`, which ships **no word vectors**; its similarities were near-meaningless. Rather than a 400 MB model, this learns PPMI+SVD vectors from the 839-line corpus in 0.09 s. |
 | `score.py` | Weighted sum of normalised terms | Same shape as the original. Every term now measures its name. |
+| `preference.py` | Learns the weights from your choices | The report's "adaptive feedback mechanism", which never existed in code. |
 
 `theme.py` will tell you when it can't help:
 
@@ -235,7 +271,8 @@ src/cc/
   music/        MIDI tokenisation and Markov continuation
   grammars/     House of Dust CFGs, sorting hat
 notebooks/      01-scorer-teardown.ipynb — the evidence, with plots
-data/corpus/    the inspiring set + SOURCES.md
+data/corpus/    poemsCC.txt + SOURCES.md
+  styles/       mumble, storytelling, drill — original seeds, expandable
 docs/logbooks/  the three original PDF reports
 reference/      third-party material and our unmodified originals
 outputs/        committed sample output
@@ -265,4 +302,8 @@ the code only.
   swappable corpus, so they're testable now.
 - More MIDI. The continuation model is sound and its training set is one loop;
   a folder of varied files would give it something to generalise from.
-- Second corpus, public-domain, for side-by-side theme steering.
+- Bigger inspiring sets. The rap seeds are ~100 bars each, which is enough to
+  work and not enough to stay surprising; the ceiling here is corpus size, not
+  model sophistication.
+- Persist learned weights between sessions, so the tool remembers a
+  collaborator rather than relearning them each time.

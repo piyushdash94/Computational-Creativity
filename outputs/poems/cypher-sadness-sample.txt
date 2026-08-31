@@ -1,11 +1,19 @@
+    style: poetry -- the original Assignment 1 inspiring set (Sadness and War)
     theme words found in corpus: sadness
     corpus associates these with it: stronger, doll, hug, eyeless, grow, saw
-[theme: sadness  meter: 12 syllables]
+[style: poetry  theme: sadness  meter: 12 syllables]
 you | the day and the terror of the marshes and planes
- me | its arms turning like a cat with a brother's tears,
-you | i feel like you're in a prison in the bathroom,
- me | The memories of the old memorial days.
+ me | i feel like you're in a prison in the bathroom,
+you | its arms turning like a cat with a brother's tears,
+ me | Blue for the day of the old memorial days.
 you | My tears are like the man on the souls of men
- me | for i shall be in the war these heroes have died
-you | Leaning into the shadows and the ice-cream smear,
- me | to take all i have no fear
+ me | Leaning into the shadows and the ice-cream smear,
+you | Causing me to take all i have no fear
+ me | For the country, for the day and the ice-cream smear,
+
+    learned from 8 choices:
+      theme      1.09 ^  #############
+      rhyme      1.18 ^  ##############
+      meter      0.95 ^  ###########
+      freshness  0.40    #####
+    leading preference: meter

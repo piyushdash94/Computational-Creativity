@@ -1,4 +1,9 @@
-# Inspiring set: sources and attribution
+# Inspiring sets: sources and attribution
+
+> This file covers `poemsCC.txt`. The rap corpora in `styles/` are **original
+> writing created for this repository** and carry no third-party rights — see
+> [`styles/README.md`](styles/README.md).
+
 
 `poemsCC.txt` is the inspiring set assembled for Assignment 1 by group 35
 (Rohan Pasricha, Piyush Dash, Andrei Mestani), October 2023.

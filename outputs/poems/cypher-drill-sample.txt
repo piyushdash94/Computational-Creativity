@@ -1,0 +1,19 @@
+    style: drill -- terse, cold, present tense, sparse imagery
+    theme words found in corpus: money
+    corpus associates these with it: when, isn't, buys, there, really, door
+[style: drill  theme: money  meter: 10 syllables]
+you | Take it with you when the money buys the door
+ me | Money don't fix it but the ends but the money isn't there
+you | Tell me who's really with you like a loop in a way
+ me | Feds on the window that I'm standing on
+you | Feds on the block with the heating and a not
+ me | No lights on the bikes and the mic's on a stand
+you | But I've got a story and it's just how it stays
+ me | I don't hold it down proper, keep it for the facts
+
+    learned from 8 choices:
+      theme      1.46 ^  #################
+      rhyme      1.00    ############
+      meter      0.56 v  #######
+      freshness  0.40    #####
+    leading preference: theme

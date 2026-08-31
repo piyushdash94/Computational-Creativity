@@ -32,22 +32,30 @@ class LineGenerator:
         self.max_overlap_ratio = max_overlap_ratio
         self.tries = tries
 
-    def line(self) -> str | None:
+    def line(self, max_words: int | None = None) -> str | None:
         """One candidate line, or None if the model could not make one."""
         return self.model.make_sentence(
-            max_overlap_ratio=self.max_overlap_ratio, tries=self.tries
+            max_overlap_ratio=self.max_overlap_ratio,
+            tries=self.tries,
+            max_words=max_words,
         )
 
-    def candidates(self, n: int = 200) -> list[str]:
+    def candidates(self, n: int = 200, max_words: int | None = None) -> list[str]:
         """``n`` distinct candidate lines.
 
         Overgenerating and then filtering is the core move: Assignment 1 kept
         the *first* line that passed a threshold, so the constraint could only
         ever reject, never prefer. Ranking a pool lets the constraints choose.
+
+        ``max_words`` caps how far the chain may wander before it must land on
+        a line ending. Without it a chain over short bars will happily splice
+        four of them together -- the model has no notion of a bar, only of
+        states -- and a thirty-word "bar" wastes a slot in the pool no matter
+        how badly the meter term scores it.
         """
         seen: set[str] = set()
         for _ in range(n * 3):
-            line = self.line()
+            line = self.line(max_words=max_words)
             if line and line not in seen:
                 seen.add(line)
             if len(seen) >= n:

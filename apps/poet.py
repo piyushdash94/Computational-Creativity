@@ -98,7 +98,8 @@ class Poet:
 
         while len(chosen) < self.lines:
             pool = [
-                c for c in self.generator.candidates(150)
+                c for c in self.generator.candidates(
+                    150, max_words=self.syllable_target + 4)
                 if c not in chosen and not is_near_duplicate(c, chosen)
             ]
             if not pool:

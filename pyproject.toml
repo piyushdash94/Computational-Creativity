@@ -1,0 +1,24 @@
+[project]
+name = "computational-creativity"
+version = "1.0.0"
+description = "Generative systems for poetry, recipes and co-creative rap, with evaluation functions that measure what they claim to."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+# The core runs fully offline. markovify generates, pronouncing supplies
+# CMUdict for syllables and rhyme, numpy trains the theme vectors.
+dependencies = [
+    "markovify>=0.9",
+    "pronouncing>=0.2",
+    "numpy>=1.21",
+]
+
+[project.optional-dependencies]
+# Assignment 2's genetic algorithm.
+recipes = ["geneticalgorithm>=1.0", "matplotlib>=3.5"]
+# Optional theme expansion and line polishing. Nothing requires it.
+llm = ["anthropic>=1.0"]
+notebooks = ["jupyter", "matplotlib>=3.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

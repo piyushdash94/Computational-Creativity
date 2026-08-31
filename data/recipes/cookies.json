@@ -1,0 +1,159 @@
+{
+  "recipes": [
+    {
+      "name": "Classic Sugar Cookies",
+      "ingredients": [
+        {
+          "amount": "200",
+          "unit": "g",
+          "ingredient": "unsalted_butter"
+        },
+        {
+          "amount": "200",
+          "unit": "g",
+          "ingredient": "granulated_sugar"
+        },
+        {
+          "amount": "2",
+          "unit": "",
+          "ingredient": "large_eggs"
+        },
+        {
+          "amount": "1",
+          "unit": "tsp",
+          "ingredient": "vanilla_extract"
+        },
+        {
+          "amount": "400",
+          "unit": "g",
+          "ingredient": "all-purpose_flour"
+        },
+        {
+          "amount": "1/2",
+          "unit": "tsp",
+          "ingredient": "baking_powder"
+        },
+        {
+          "amount": "1/4",
+          "unit": "tsp",
+          "ingredient": "salt"
+        },
+        {
+          "amount": "additional",
+          "unit": "",
+          "ingredient": "additional_granulated_sugar (for_rolling)"
+        },
+        {
+          "amount": "additional",
+          "unit": "",
+          "ingredient": "colored_sprinkles (optional)"
+        }
+      ]
+    },
+    {
+      "name": "Cranberry Sugar Cookies",
+      "ingredients": [
+        {
+          "amount": "150",
+          "unit": "g",
+          "ingredient": "unsalted butter"
+        },
+        {
+          "amount": "150",
+          "unit": "g",
+          "ingredient": "granulated sugar"
+        },
+        {
+          "amount": "1",
+          "unit": "",
+          "ingredient": "large egg"
+        },
+        {
+          "amount": "1",
+          "unit": "tsp",
+          "ingredient": "vanilla extract"
+        },
+        {
+          "amount": "225",
+          "unit": "g",
+          "ingredient": "all-purpose flour"
+        },
+        {
+          "amount": "1/2",
+          "unit": "tsp",
+          "ingredient": "baking soda"
+        },
+        {
+          "amount": "1/4",
+          "unit": "tsp",
+          "ingredient": "salt"
+        },
+        {
+          "amount": "150",
+          "unit": "g",
+          "ingredient": "dried cranberries"
+        }
+      ]
+    },
+    {
+      "name": "Lemon Glazed Sugar Cookies",
+      "ingredients": [
+        {
+          "amount": "180",
+          "unit": "g",
+          "ingredient": "unsalted butter"
+        },
+        {
+          "amount": "200",
+          "unit": "g",
+          "ingredient": "granulated sugar"
+        },
+        {
+          "amount": "1",
+          "unit": "",
+          "ingredient": "large egg"
+        },
+        {
+          "amount": "1",
+          "unit": "tsp",
+          "ingredient": "vanilla extract"
+        },
+        {
+          "amount": "1",
+          "unit": "tsp",
+          "ingredient": "lemon zest"
+        },
+        {
+          "amount": "375",
+          "unit": "g",
+          "ingredient": "all-purpose flour"
+        },
+        {
+          "amount": "1/2",
+          "unit": "tsp",
+          "ingredient": "baking powder"
+        },
+        {
+          "amount": "1/4",
+          "unit": "tsp",
+          "ingredient": "salt"
+        },
+        {
+          "amount": "additional",
+          "unit": "",
+          "ingredient": "granulated sugar (for rolling)"
+        },
+        {
+          "amount": "1",
+          "unit": "cup",
+          "ingredient": "powdered sugar (for glaze)"
+        },
+        {
+          "amount": "2",
+          "unit": "tbsp",
+          "ingredient": "fresh lemon juice (for glaze)"
+        }
+      ]
+    }
+  ]
+}

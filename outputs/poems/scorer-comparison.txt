@@ -1,0 +1,43 @@
+generated 6 poems on theme 'war'
+
+original scorer:
+    range +0.125 .. +0.875   spread 0.750
+fixed scorer:
+    range +0.393 .. +0.466   spread 0.074
+
+rank agreement on 6 poems: 1/6 positions identical
+
+original scorer, term by term:
+     syllables   rhyme  errors    total
+             8       7       9    0.750
+             8       7      11    0.500
+             8       7      10    0.625
+             8       7      11    0.500
+             8       7       8    0.875
+             8       7      14    0.125
+
+    The syllable term is 8 for every poem, and the rhyme term is 7 for every poem.
+    Only the error count varies, so those two terms contribute
+    nothing at all to the ranking. The scorer that advertised
+    syllables, rhyme and grammar is a plural-and-past-tense
+    penalty wearing the name of a poetry metric.
+
+--- best poem by the FIXED scorer ---
+Monster deep in the war was illegal,
+And that is the ultimate night.
+Once in a prison in the darkness on a maiden flight
+Black for the day of the old delight;
+to take all i have no control
+Depression is perfectionism, when you look into a black hole
+Pain in my bed, in my room, in my soul
+It's war itself, that is thrashed by your family and friends
+
+--- best poem by the ORIGINAL scorer ---
+Monster deep in the war was illegal,
+And that is the ultimate night.
+Once in a prison in the darkness on a maiden flight
+Black for the day of the old delight;
+to take all i have no control
+Depression is perfectionism, when you look into a black hole
+Pain in my bed, in my room, in my soul
+It's war itself, that is thrashed by your family and friends
